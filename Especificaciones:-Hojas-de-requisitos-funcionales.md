@@ -1,2 +1,2 @@
-![REQUISITOS FUNCIONALES](https://user-images.githubusercontent.com/91539559/164069277-196e25e2-17a4-476a-8b2b-9bea8c833f2b.jpg)
+![REQUISITOS FUNCIONALES CALCULADORA](https://user-images.githubusercontent.com/91539559/164069381-59f5a7ec-3511-411a-9f43-cae6ab974e2c.JPG)
 
