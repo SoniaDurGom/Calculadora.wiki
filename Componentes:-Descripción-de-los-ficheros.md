@@ -1,5 +1,6 @@
 Los archivos están distribuidos de tal forma que visualmente sean de fácil acceso y con nombres descriptivos.
-### **COMPONENTES**
+### COMPONENTES
+
 ## - Carpeta JavaScript
 ## - Carpeta testing JavaScript
 ## - Carpeta HTML
