@@ -2,7 +2,7 @@ Los archivos están distribuidos de tal forma que visualmente sean de fácil acc
 
 ### COMPONENTES
 
-## - Carpeta JavaScript
+## Carpeta JavaScript
 ## - Carpeta testing JavaScript
 ## - Carpeta HTML
 ## - Carpeta CSS
