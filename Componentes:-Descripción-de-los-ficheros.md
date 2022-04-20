@@ -14,6 +14,6 @@ Construido de manera que la calculadora se pueda adaptar a diferentes formatos d
 
 En este hemos realizado mediante le uso de grid una retícula para que el panel de las teclas de la calculadora se mas fácil de modificar y modularizar, hemos incluido animaciones para el movimiento de brazos y piernas mediante el uso de la propiedad 'background-image' además de transiciones en los botones, etc..
 ## - [Carpeta  imágenes](https://github.com/SoniaDurGom/Calculadora/tree/main/IMG)
-Contiene imágenes para aplicar como fondo en el HTML y asi poder aplicar la propiedad 'background-image'.
+Contiene imágenes en formato svg (realizadas con Adobe Illustrator) para aplicar como fondo en el HTML y así poder aplicar la propiedad 'background-image'.
 
 
