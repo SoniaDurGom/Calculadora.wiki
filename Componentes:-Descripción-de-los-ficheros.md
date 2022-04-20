@@ -3,9 +3,17 @@ Los archivos están distribuidos de tal forma que visualmente sean de fácil acc
 # COMPONENTES
 
 ## - Carpeta JavaScript
+Esta carpeta contiene el programa de la calculadora en dicho lenguaje, pudiendo realizar tanto suma, resta, multiplicación y división.
 ## - Carpeta testing JavaScript
+En ella se incluye el archivo testing para realizar comprobaciones y asegurarnos de que funciona el programa correctamente.
 ## - Carpeta HTML
+En ella se encuentra el archivo HTML de la aplicación para darle forma a nuestra calculadora.
 ## - Carpeta CSS
+En ella se encuentra el archivo CSS, el cuál enlazado con el archivo HTML aplica el estilo deseado:
+Construido de manera que la calculadora se pueda adaptar a diferentes formatos de pantalla.
+
+En este hemos realizado mediante le uso de grid una retícula para que el panel de las teclas de la calculadora se mas fácil de modificar y modularizar, hemos incluido animaciones para el movimiento de brazos y piernas mediante el uso de la propiedad 'background-image' además de transiciones en los botones, etc..
 ## - Carpeta con imágenes para aplicar al HTML
+Contiene imágenes para aplicar como fondo en el HTML y asi poder aplicar la propiedad 'background-image'.
 
 
