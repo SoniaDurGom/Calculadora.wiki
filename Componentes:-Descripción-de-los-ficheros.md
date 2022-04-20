@@ -6,7 +6,10 @@ Los archivos están distribuidos de tal forma que visualmente sean de fácil acc
 Esta carpeta contiene el programa de la calculadora en dicho lenguaje, pudiendo realizar tanto suma, resta, multiplicación y división.
 ## - [Carpeta testing](https://github.com/SoniaDurGom/Calculadora/tree/main/Testing)
 En ella se incluye el archivo test.js para realizar comprobaciones y asegurarnos de que funciona el programa correctamente.
-Comprobaciones realizadas: que obtiene los números y operadores introducidos adecuadamente, el funcionamiento del borrado, que  cada una de las operaciones que realiza la calculadora, con números decimales, con números negativos con numero negativo el primero o el segundo únicamente funcionen también como deberían..
+Comprobaciones realizadas:
+* Obtención de los números y operadores introducidos adecuadamente.
+* Funcionamiento del borrado.
+* Cada una de las operaciones que realiza la calculadora, con números decimales, con números negativos, con numero negativo el primero o el segundo únicamente funcionen también como deberían..
 ## - [Carpeta HTML](https://github.com/SoniaDurGom/Calculadora/tree/main/HTML)
 En ella se encuentra el archivo HTML de la aplicación para darle forma a nuestra calculadora.
 ## - [Carpeta CSS](https://github.com/SoniaDurGom/Calculadora/tree/main/CSS)
