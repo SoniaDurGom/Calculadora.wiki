@@ -44,7 +44,7 @@ Contiene el archivo HTML, el cuál permite la interacción con la aplicación, c
 En ella se dispone del archivo CSS, que establece el comportamiento de la estructura del HTML dándole su original diseño:
 La calculadora se ajusta a cualquier formato de pantalla, y contiene un teclado construido mediante la función "grid", lo que le da una propiedad modular, permitiéndo libertad para futuras reposiciones, modificaciones o creaciones de teclas.
 
-En futuras versiones recibirá nuevos cambios estéticos: animaciones de los brazos y piernas, rediseño de la pantalla, temas... y más por venir. 
+En futuras versiones recibirá nuevos cambios estéticos: animaciones de los brazos y piernas, rediseño de la pantalla, temas... y más características por venir. 
 ## - [Carpeta  imágenes](https://github.com/SoniaDurGom/Calculadora/tree/main/IMG)
 Contiene imágenes en formato svg (realizadas con Adobe Illustrator) para aplicar como fondo en el HTML y así poder aplicar la propiedad 'background-image'.
 
