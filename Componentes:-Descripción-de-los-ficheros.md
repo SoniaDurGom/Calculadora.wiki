@@ -41,9 +41,10 @@ Comprobaciones realizadas:
 ## - [Carpeta HTML](https://github.com/SoniaDurGom/Calculadora/tree/main/HTML)
 Contiene el archivo HTML, el cuál permite la interacción con la aplicación, con un estilo único y reconocible.
 ## - [Carpeta CSS](https://github.com/SoniaDurGom/Calculadora/tree/main/CSS)
+En ella se dispone del archivo CSS, que establece el comportamiento de la estructura del HTML dándole su original diseño:
+La calculadora se ajusta a cualquier formato de pantalla, y contiene un teclado construido mediante la función "grid", lo que le da una propiedad modular, permitiéndo libertad para futuras reposiciones, modificaciones o creaciones de teclas.
 
-En ella se dispone el archivo CSS, que establece el comportamiento de la estructura del HTML dandole su diseño particular:
-Su diseño permite que se ajute a cualquier formato de pantalla, junto a un 
+En futuras versiones recibirá nuevos cambios estéticos: animaciones de los brazos y piernas, rediseño de la pantalla, temas... y más por venir. 
 ## - [Carpeta  imágenes](https://github.com/SoniaDurGom/Calculadora/tree/main/IMG)
 Contiene imágenes en formato svg (realizadas con Adobe Illustrator) para aplicar como fondo en el HTML y así poder aplicar la propiedad 'background-image'.
 
