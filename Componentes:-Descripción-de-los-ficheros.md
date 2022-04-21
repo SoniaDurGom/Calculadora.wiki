@@ -39,12 +39,11 @@ Comprobaciones realizadas:
 * Funcionamiento del borrado.
 * Cada una de las operaciones que realiza la calculadora, con números decimales, con números negativos, con numero negativo el primero o el segundo únicamente funcionen también como deberían..
 ## - [Carpeta HTML](https://github.com/SoniaDurGom/Calculadora/tree/main/HTML)
-En ella se encuentra el archivo HTML de la aplicación para darle forma a nuestra calculadora.
+Contiene el archivo HTML, el cuál permite la interacción con la aplicación, con un estilo único y reconocible.
 ## - [Carpeta CSS](https://github.com/SoniaDurGom/Calculadora/tree/main/CSS)
-En ella se encuentra el archivo CSS, el cuál enlazado con el archivo HTML aplica el estilo deseado:
-Construido de manera que la calculadora se pueda adaptar a diferentes formatos de pantalla.
 
-En este hemos realizado mediante le uso de grid una retícula para que el panel de las teclas de la calculadora se mas fácil de modificar y modularizar, hemos incluido animaciones para el movimiento de brazos y piernas mediante el uso de la propiedad 'background-image' además de transiciones en los botones, etc..
+En ella se dispone el archivo CSS, que establece el comportamiento de la estructura del HTML dandole su diseño particular:
+Su diseño permite que se ajute a cualquier formato de pantalla, junto a un 
 ## - [Carpeta  imágenes](https://github.com/SoniaDurGom/Calculadora/tree/main/IMG)
 Contiene imágenes en formato svg (realizadas con Adobe Illustrator) para aplicar como fondo en el HTML y así poder aplicar la propiedad 'background-image'.
 
