@@ -4,6 +4,18 @@ Los archivos están distribuidos de tal forma que visualmente sean de fácil acc
 
 ## - [Carpeta JS](https://github.com/SoniaDurGom/Calculadora/tree/main/JS)
 Esta carpeta contiene el programa de la calculadora en dicho lenguaje, pudiendo realizar tanto suma, resta, multiplicación y división.
+### Variables globales
+resultado --> Resultado de la operación
+num1 --> Valor del primer operador, entero.
+num2 --> Valor del segundo operador, entero.
+operador --> Valor de Operación a realizar, char.
+#### Variables utilizadas para recibir como num1 y num2 números de más de un digito.
+numCadena --> El valor del número guardado como cadena. Así se pueden concatenar los números y mostrarse en la interfaz.
+aux --> Variable auxiliar, para guardar el valor de numCadena como entero. Almacena temporalmente los valores que finalmente se guardarán en num1 y num2. 
+count --> Contador utilizado para poder recibir como num2 un numero de varios dígitos.
+
+### Funciones
+
 ## - [Carpeta testing](https://github.com/SoniaDurGom/Calculadora/tree/main/Testing)
 En ella se incluye el archivo test.js para realizar comprobaciones y asegurarnos de que funciona el programa correctamente.
 Comprobaciones realizadas:
