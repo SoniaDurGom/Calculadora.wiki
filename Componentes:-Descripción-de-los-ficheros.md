@@ -15,6 +15,22 @@ Esta carpeta contiene el programa de la calculadora en dicho lenguaje, pudiendo 
 * count --> Contador utilizado para poder recibir como num2 un numero de varios dígitos.
 
 ### Funciones
+#### Lógica. Sobre estos se realizan los test.
+* obtenerNumero(numero) --> Recibe los números que se usarán en la operación y los guarda en la variable correspondiente. (num1 o num2)
+* obtenerOperador(operador) --> Recibe el operador que se usará en la operación y lo guarda en la variable correspondiente. (operador)
+* sumar() --> Devuelve la suma de los números recibidos.
+* restar() --> Devuelve la resta de los números recibidos.
+* multiplicar() --> Devuelve la multiplicación de los números recibidos.
+* dividir() --> Devuelve la división de los números recibidos. 
+* borrar() --> Establece todos los valores globales a null.
+* calcular() --> Según el operador seleccionado se devolverá el resultado de la cuenta.
+
+#### Comunicación con la interfaz.
+* mostrar() --> Muestra el numero por pantalla.
+* imprimirNumero(numero) --> Muestra el numero por pantalla
+* imprimirOperador(operador) --> Muestra el numero por pantalla.
+* clr() --> Borra la pantalla de la calculadora
+
 
 ## - [Carpeta testing](https://github.com/SoniaDurGom/Calculadora/tree/main/Testing)
 En ella se incluye el archivo test.js para realizar comprobaciones y asegurarnos de que funciona el programa correctamente.
