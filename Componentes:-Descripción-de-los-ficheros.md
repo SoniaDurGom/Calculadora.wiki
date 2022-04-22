@@ -33,7 +33,7 @@ Esta carpeta contiene el programa de la calculadora en dicho lenguaje, pudiendo 
 
 
 ## - [Carpeta testing](https://github.com/SoniaDurGom/Calculadora/tree/main/Testing)
-En ella se incluye el archivo test.js para realizar comprobaciones y asegurarnos de que funciona el programa correctamente.
+En ella se incluye el archivo test.js de JEST para realizar comprobaciones y asegurarnos de que funciona el programa correctamente.
 Comprobaciones realizadas:
 * Obtención de los números y operadores introducidos adecuadamente.
 * Funcionamiento del borrado.
