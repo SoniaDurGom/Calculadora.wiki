@@ -46,6 +46,6 @@ La calculadora se ajusta a cualquier formato de pantalla, y contiene un teclado 
 
 En futuras versiones recibirá nuevos cambios estéticos: animaciones de los brazos y piernas, rediseño de la pantalla, temas... ¡y más características por venir!
 ## - [Carpeta  imágenes](https://github.com/SoniaDurGom/Calculadora/tree/main/IMG)
-Contiene imágenes en formato svg (realizadas con Adobe Illustrator) para aplicar como fondo en el HTML y así poder aplicar la propiedad 'background-image'.
+Contiene imágenes en formato svg (realizadas con Adobe Illustrator) para aplicar como fondo en el HTML y así poder aplicar en futuras mejoras de nuestro proyecto la propiedad 'background-image' con una animación simulando que se mueve la calculadora poniendo diferentes posiciones de los brazos y piernas de esta.
 
 
